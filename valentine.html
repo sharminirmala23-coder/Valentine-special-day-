@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>My Valentine Surprise</title>
+<style>
+    body {
+        background-color: #ffe6f0;
+        font-family: Arial, sans-serif;
+        text-align: center;
+        margin-top: 100px;
+    }
+    h1 {
+        color: #d63384;
+        font-size: 40px;
+    }
+    button {
+        padding: 15px 25px;
+        font-size: 18px;
+        margin: 10px;
+        border: none;
+        border-radius: 10px;
+        cursor: pointer;
+    }
+    .yes { background-color: #ff4d6d; color: white; }
+    .no { background-color: #6c757d; color: white; }
+</style>
+</head>
+
+<body>
+
+<h1>Will you be my Valentine? ❤️</h1>
+
+<button class="yes" onclick="yesClicked()">Yes 💖</button>
+<button class="no" onclick="noClicked()">No 😢</button>
+
+<script>
+function yesClicked() {
+    alert("Yay! I love you ❤️");
+}
+
+function noClicked() {
+    alert("Think again 😜");
+}
+</script>
+
+</body>
+</html>
